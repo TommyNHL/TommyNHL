@@ -5,20 +5,20 @@ I am a Scientist & AI Engineer working at the intersection of Sciences and AI Ap
 With a PhD in Chemistry and a background in clinical research, my mission is to merge intelligent AI agentic workflows with data-driven health-tech solutions to accelerate scientific discovery.
 
 ## 🚀 What I Do
-> - Multi-Omics & Biomarker Discovery:\
->> - Analyzing complex, multimodal human datasets and applying machine learning to mass spectrometry-based metabolomics.
-> - Agentic AI & Automation:\
->> - Developing autonomous LLM workflows and multi-agent systems to streamline scientific research, data curation, and pipeline orchestration.
-> - Data Engineering & Backend:\
->> - Building robust data pipelines, managing databases, and utilizing "vibe coding" methodologies to rapidly prototype production-ready backend architectures.
+### Multi-Omics & Biomarker Discovery:
+> - Analyzing complex, multimodal human datasets and applying machine learning to mass spectrometry-based metabolomics.
+### Agentic AI & Automation:
+> - Developing autonomous LLM workflows and multi-agent systems to streamline scientific research, data curation, and pipeline orchestration.
+### Data Engineering & Backend:
+> - Building robust data pipelines, managing databases, and utilizing "vibe coding" methodologies to rapidly prototype production-ready backend architectures.
 
 ## 🛠️ Technical Stack
-> - AI & LLMs:\
->> - Agentic Workflows, LLM Applications, Prompt Engineering, Retrieval-Augmented Generation (RAG).
-> - Data Science & ML:\
->> - Multi-omics Data Analysis, Machine Learning, Predictive Modeling, Multimodal Integration.
-> - Software & Data Engineering:\
->> - Backend Development, Database Management, Pipeline Automation, Rapid Prototyping.
+### AI & LLMs:
+> - Agentic Workflows, LLM Applications, Prompt Engineering, Retrieval-Augmented Generation (RAG).
+### Data Science & ML:
+> - Multi-omics Data Analysis, Machine Learning, Predictive Modeling, Multimodal Integration.
+### Software & Data Engineering:
+> - Backend Development, Database Management, Pipeline Automation, Rapid Prototyping.
 
 ---
 
