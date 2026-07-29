@@ -2,7 +2,7 @@
 
 Welcome to my profile!\
 I am a Scientist & AI Engineer working at the intersection of Sciences and AI Applications.\
-With a PhD in Chemistry and a background in clinical research, my mission is to merge intelligent AI agentic workflows with data-driven health-tech solutions to accelerate scientific discovery.
+With a PhD in Chemistry and a background in clinical research, my mission is to merge intelligent AI agentic workflows with data-driven sci- & health- tech solutions to accelerate scientific discovery.
 
 ## 🚀 What I Do
 ### Multi-Omics & Biomarker Discovery:
