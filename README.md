@@ -1,12 +1,28 @@
-## Hi there 👋
+# Hi there 👋 I'm Tommy
 
-**TommyNHL/TommyNHL** is my ✨ self-introduction ✨ repository.
+Welcome to my profile! I am a scientist & AI engineer passionate about merging **AI agentic workflows** with **health-tech solutions**.
 
-Feel free to ask me about the tech stack behind it!
-- 🌱 I’m currently learning how to integrate agentic workflows into a web app,
-- 🔭 I’m also working on a project that collects dietary records and automatically calculates a healthy eating score for users.
-- 🤔 I’d love comments on the UI/UX—especially how to make the experience clearer and more motivating.
+---
 
-- 📫 How to reach me: Email: research.tommyn.lok@gmail.com
-- ⚡📱 Scan to use my App
+## 🚀 Featured Project: AI-Powered Dietary Tracker
+An intelligent web application that collects dietary records, processes them via autonomous AI agents, and calculates an actionable **Healthy Eating Score** for users.
+
+---
+
+## 🎯 Current Focus & Learning Goals
+* 🧠 **Agentic Workflows:** Implementing stateful, multi-agent architectures inside production web applications.
+* 🥗 **Nutritional Data Processing:** Optimizing LLM prompt structures to accurately parse complex, unstructured food logs.
+* 🎨 **UI/UX Optimization:** Seeking feedback on how to make health tracking highly intuitive, visual, and habit-forming.
+
+---
+
+## 📱 Try My App
+Scan the QR code below to access the live deployment:
+
 ![My App QR Code](https://drive.google.com/file/d/10_pCTU0qlTiuRwxQ4CuyQqSsgJP2hpqt/view)
+
+---
+
+## 📫 Connect With Me
+* **Email:** [research.tommyn.lok@gmail.com](mailto:research.tommyn.lok@gmail.com)
+* **GitHub:** [@TommyNHL](https://github.com)
