@@ -38,6 +38,7 @@ An intelligent web application that collects dietary records, processes them via
 Scan the QR code below to access the live deployment:
 
 <img src="https://drive.google.com/uc?export=view&id=17LeqQVh60ZTT4nFcxu-qgXiTZdeb-b3D" width="30%" alt="My APP QR Code">
+
 ---
 
 ## 📫 Connect With Me
